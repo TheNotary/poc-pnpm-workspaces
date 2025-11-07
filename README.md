@@ -1,0 +1,4 @@
+# Monorepo Notes
+
+I feel like everytime I start a new javascript browser monorepo, I wind up spending a day researching the latest best-practice for splitting components out of the "main" frontend web application.  Last time the solution was symlinks and a manual instruction in the readme with the knowlege that this would not work on Windows.  I was under the impression that through my adoption of pnpm monorepo support would be there out of the box with a simple `pnpm link ../path-to-dep` but as it turns out, one day later: no.  I would instead need to stir up documentation around using npm and pnpm workspaces.  I don't know where it got it's information, but Claude was narrowly able to finish the google searching and assemble the reasonable configuration in the `claude` folder.  I left the failed work from the otherone in case I find bandwidth to see why it couldn't put things together and only produced a collection of non-functional slop.
+
