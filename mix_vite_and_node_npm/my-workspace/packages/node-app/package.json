@@ -1,0 +1,9 @@
+{
+  "name": "@my-workspace/node-app",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@my-workspace/vite-lib": "*",
+    "tsx": "^4.7.0"
+  }
+}
